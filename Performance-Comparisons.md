@@ -8,6 +8,8 @@ The two different versions perform quite differently depending on the used defin
 
 If in the following plots there is a red dotted vertical line this means that starting from there on the complicated version is faster than the simple one and if there is a magenta rule it means that the simple version took over again.
 
+The plots are created with commit [71f3aaa](https://github.com/Skillmon/tex_insertionsort/commit/71f3aaa7bfc436a0f911bc530ded2537312cb720).
+
 ## Optimal Definitions
 ### 0-80 Elements
 ![sorted_optimal_small plot-1](https://user-images.githubusercontent.com/8701017/68862297-7ea54e80-06ed-11ea-9ddc-eb2bcc6fe5c7.png)
