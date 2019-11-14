@@ -20,3 +20,14 @@ The plots are created with commit [71f3aaa](https://github.com/Skillmon/tex_inse
 ![sorted_optimal plot-1](https://user-images.githubusercontent.com/8701017/68862562-f6737900-06ed-11ea-8f83-ac80ad3b8343.png)
 ![random_optimal plot-1](https://user-images.githubusercontent.com/8701017/68862599-068b5880-06ee-11ea-8701-8eb04c171f8c.png)
 ![reverse_optimal plot-1](https://user-images.githubusercontent.com/8701017/68862627-11de8400-06ee-11ea-8a48-c19b80d6dd4e.png)
+
+## Default Definitions
+### 0-80 Elements
+![sorted_default_small plot-1](https://user-images.githubusercontent.com/8701017/68871170-5244fe80-06fc-11ea-987b-a60bad9b1ded.png)
+![random_default_small plot-1](https://user-images.githubusercontent.com/8701017/68871212-625cde00-06fc-11ea-9a05-ec4dfdefe9c4.png)
+![reverse_default_small plot-1](https://user-images.githubusercontent.com/8701017/68871253-6be64600-06fc-11ea-8931-50a88aa67bc9.png)
+
+### 0-160 Elements
+![sorted_default plot-1](https://user-images.githubusercontent.com/8701017/68871292-7c96bc00-06fc-11ea-8576-6b3d3a1af72c.png)
+![random_default plot-1](https://user-images.githubusercontent.com/8701017/68871314-87515100-06fc-11ea-8c18-992d96b75c1c.png)
+![reverse_default plot-1](https://user-images.githubusercontent.com/8701017/68871354-920be600-06fc-11ea-846a-438e2f6b19ac.png)
