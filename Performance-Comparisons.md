@@ -1,6 +1,18 @@
 I did a bit of benchmarking (all done with the help of [`l3benchmark`](https://ctan.org/pkg/l3experimental?lang=en) and a target duration of 5 seconds). The following shows a few of the results. In every benchmark the input was a list of integers of variable length.
 
-# Comparison between Versions
+# Contents
+
+- [Comparison between Versions](#cmpversions)
+  - [Optimal Definitions](#cmpversions:opt)
+    - [0-80 Elements](#cmpversions:opt:80)
+    - [0-160 Elements](#cmpversions:opt:160)
+  - [Default Definitions](#cmpversions:def)
+    - [0-80 Elements](#cmpversions:def:80)
+    - [0-160 Elements](#cmpversions:def:160)
+
+
+
+# Comparison between Versions<a name="cmpversions"/>
 
 Each version was used once with the default definition and once with the optimal definition for the integer-list case. I did no additional filtering or calculations on the data (except for removing the time offset for random inputs to create those), so the following graphs represent the raw output of `l3benchmark`.
 
@@ -10,24 +22,24 @@ If in the following plots there is a red dotted vertical line this means that st
 
 The plots are created with commit [71f3aaa](https://github.com/Skillmon/tex_insertionsort/commit/71f3aaa7bfc436a0f911bc530ded2537312cb720).
 
-## Optimal Definitions
-### 0-80 Elements
+## Optimal Definitions<a name="cmpversions:opt"/>
+### 0-80 Elements<a name="cmpversions:opt:80"/>
 ![sorted_optimal_small plot-1](https://user-images.githubusercontent.com/8701017/68862297-7ea54e80-06ed-11ea-9ddc-eb2bcc6fe5c7.png)
 ![random_optimal_small plot-1](https://user-images.githubusercontent.com/8701017/68862468-c5934400-06ed-11ea-964c-2b098b318742.png)
 ![reverse_optimal_small plot-1](https://user-images.githubusercontent.com/8701017/68862534-e9ef2080-06ed-11ea-84e8-3d156cc2544c.png)
 
-### 0-160 Elements
+### 0-160 Elements<a name="cmpversions:opt:160"/>
 ![sorted_optimal plot-1](https://user-images.githubusercontent.com/8701017/68862562-f6737900-06ed-11ea-8f83-ac80ad3b8343.png)
 ![random_optimal plot-1](https://user-images.githubusercontent.com/8701017/68862599-068b5880-06ee-11ea-8701-8eb04c171f8c.png)
 ![reverse_optimal plot-1](https://user-images.githubusercontent.com/8701017/68862627-11de8400-06ee-11ea-8a48-c19b80d6dd4e.png)
 
-## Default Definitions
-### 0-80 Elements
+## Default Definitions<a name="cmpversions:def"/>
+### 0-80 Elements<a name="cmpversions:def:80"/>
 ![sorted_default_small plot-1](https://user-images.githubusercontent.com/8701017/68871170-5244fe80-06fc-11ea-987b-a60bad9b1ded.png)
 ![random_default_small plot-1](https://user-images.githubusercontent.com/8701017/68871212-625cde00-06fc-11ea-9a05-ec4dfdefe9c4.png)
 ![reverse_default_small plot-1](https://user-images.githubusercontent.com/8701017/68871253-6be64600-06fc-11ea-8931-50a88aa67bc9.png)
 
-### 0-160 Elements
+### 0-160 Elements<a name="cmpversions:def:160"/>
 ![sorted_default plot-1](https://user-images.githubusercontent.com/8701017/68871292-7c96bc00-06fc-11ea-8576-6b3d3a1af72c.png)
 ![random_default plot-1](https://user-images.githubusercontent.com/8701017/68871314-87515100-06fc-11ea-8c18-992d96b75c1c.png)
 ![reverse_default plot-1](https://user-images.githubusercontent.com/8701017/68871354-920be600-06fc-11ea-846a-438e2f6b19ac.png)
